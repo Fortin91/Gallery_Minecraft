@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url('../fonts/Roboto-VariableFont_wdth\,wght.ttf')
+}
+
+body {
+    font-family: "Roboto";
+}
+
+main {
+    width: 70%;
+    margin: auto;
+
+    padding: 20px;
+
+    border: 2px solid rgb(0, 0, 0);
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    box-shadow: 0 0 10px 1px rgba(0,0,0,0.2);
+
+
+}
+
+h1{
+    width: 100%;
+    text-align: center;
+}
+
+.photo {
+    width: 1200px;
+    height: 300px;
+
+    background-size: cover;
+    background-position: 50%;
+
+
+    margin-bottom: 30px;
+    margin-left: 30px;
+    margin-right: 30px;
+
+    margin: 30px 50px 10px 50px;
+}
+
+.photo1 {
+    background-image: url('../images/1.webp')
+}
+
+.photo2 {
+    background-image: url('../images/2.webp')
+}
+
+.photo3 {
+    background-image: url('../images/3.webp')
+}
+
+.photo4 {
+    background-image: url('../images/4.webp')
+}
+
+.photo5 {
+    background-image: url('../images/5.webp')
+}
+
+.photo6 {
+    background-image: url('../images/6.webp')
+}
+
+.photo7 {
+    background-image: url('../images/7.webp')
+}
+
+.photo8 {
+    background-image: url('../images/8.webp')
+}
+
+.photo9 {
+    background-image: url('../images/9.webp')
+}
+
+.photo10 {
+    background-image: url('../images/10.webp')
+}
+
+.photo11 {
+    background-image: url('../images/11.webp')
+}
